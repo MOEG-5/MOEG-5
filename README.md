@@ -8,7 +8,6 @@ Most of what's below exists because I needed it. The rest exists because apparen
 
 ## what I build
 
-**[FindOut](https://github.com/MOEG-5/FindOut-client)** — answers for questions too small to deserve opening a browser tab. Hit a hotkey, ask something or paste an image, get a short answer. Rust/Slint desktop client + PWA, with model routing and web search politely pretending not to exist. My main ongoing project.
 
 **[D2Rcompanion](https://github.com/MOEG-5/D2Rcompanion)** — reads your Diablo II: Resurrected rune stash from a screenshot and shows what you can craft, including what you're one rune short of. Runewords, cube recipes and item lookup. Python; Linux and Windows.
 
@@ -34,4 +33,4 @@ I mostly build AI into tools as infrastructure. Ideally you see the useful resul
 
 ## currently
 
-Building FindOut, making small tools I actually use, and job hunting in Finland. Learning software engineering by accidentally needing software engineering.
+Making small tools I actually use, and job hunting in Finland. Learning software engineering by accidentally needing software engineering.
